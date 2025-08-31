@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestor de Tareas (Entrega 2)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Gestor de Tareas</h1>
+  <p>Simulador con DOM + Eventos + localStorage.</p>
+
+  <form id="form-tarea">
+    <label for="titulo">Título</label>
+    <input id="titulo" name="titulo" type="text" />
+    <label for="prioridad">Prioridad</label>
+    <select id="prioridad" name="prioridad">
+      <option value="alta">Alta</option>
+      <option value="media">Media</option>
+      <option value="baja">Baja</option>
+    </select>
+    <button type="submit">Agregar</button>
+    <span id="msg"></span>
+  </form>
+
+  <h2>Listado</h2>
+  <div>
+    Total: <span id="r-total">0</span> |
+    Completas: <span id="r-completas">0</span> |
+    Progreso: <span id="r-progreso">0%</span>
+  </div>
+
+  <ul id="lista"></ul>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

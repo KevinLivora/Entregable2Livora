@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+label { display:block; margin-top:8px; }
+input, select { padding:6px; }
+button { margin-top:8px; }
+#msg { margin-left:10px; color:#666; }
+ul { padding-left: 18px; }
+li { margin: 6px 0; }
+.done { text-decoration: line-through; color:#888; }
